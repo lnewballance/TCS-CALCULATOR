@@ -1,0 +1,312 @@
+<!-- ... existing code ... -->
+                    <button onclick="switchGuideTab('all30')" id="tab-btn-all30" class="px-4 py-2 text-xs font-bold rounded-t-lg text-slate-600 hover:text-slate-900 border-b-2 border-transparent whitespace-nowrap">
+                        👑 Todo Incluido 3.0 (Seguro y Sala VIP)
+                    </button>
+                    <button onclick="switchGuideTab('all40')" id="tab-btn-all40" class="px-4 py-2 text-xs font-bold rounded-t-lg text-slate-600 hover:text-slate-900 border-b-2 border-transparent whitespace-nowrap">
+                        🛡️ Todo Incluido 4.0 (Cancelación Cualquier Razón)
+                    </button>
+                    <button onclick="switchGuideTab('sales')" id="tab-btn-sales" class="px-4 py-2 text-xs font-bold rounded-t-lg text-slate-600 hover:text-slate-900 border-b-2 border-transparent whitespace-nowrap">
+                        🎯 Consejo de Ventas (3.0 y 4.0)
+                    </button>
+                </div>
+
+                <!-- Tab 1: Pitch & Guion Rápido -->
+                <div id="guide-tab-pitch" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-blue-50/70 border border-blue-200/80 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-blue-800">1. Apertura y Posicionamiento en Proquote</span>
+                                <button onclick="copyTextSnippet('pitch-open')" class="text-xs font-bold text-blue-700 hover:underline flex items-center gap-1">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copiar
+                                </button>
+                            </div>
+                            <p id="pitch-open" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                "En los viajes cualquier cosa puede pasar —sobre todo si reservamos con mucha anticipación o de último minuto— y no queremos que una demora de vuelo o equipaje arruine la experiencia. Además de la tarifa base que ya revisamos, con <strong>Travel Care Service (TCS)</strong> en tu cotización de Proquote tienes tres niveles según lo que más te importe proteger: <strong>Básico</strong>, <strong>Premium</strong> y <strong>Todo Incluido</strong>."
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200/80 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">2. Cierre Recomendado (Anclaje de Valor)</span>
+                                <button onclick="copyTextSnippet('pitch-close')" class="text-xs font-bold text-emerald-700 hover:underline flex items-center gap-1">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copiar
+                                </button>
+                            </div>
+                            <p id="pitch-close" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                "Para un viaje sin preocupaciones, lo más práctico es elegir el nivel según tu principal factor de riesgo: si buscas soporte VIP 24/7, caída de precio y reacomodo de vuelos/conexiones, <strong>Básico</strong> lo cubre; si quieres cambios sin cargos de agencia ni penalidad de aerolínea o hotel flexible, va <strong>Premium</strong>; y si quieres máxima cobertura o cancelar por cualquier motivo, <strong>Todo Incluido</strong> te respalda."
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-600">
+                        <div class="flex items-start sm:items-center gap-2.5">
+                            <i data-lucide="info" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5 sm:mt-0"></i>
+                            <span><strong>Regla OAF:</strong> El porcentaje de TCS se calcula sobre el precio final de venta del boleto (OAF) por pasajero, respetando siempre la tarifa mínima vigente de la versión activa.</span>
+                        </div>
+                        <button onclick="copyCurrentQuote()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white font-bold hover:bg-slate-800 transition shrink-0">
+                            Copiar Cotización Actual
+                        </button>
+                    </div>
+                </div>
+                            <div class="p-2.5 bg-white rounded-lg border border-indigo-200/80">
+                                <div class="font-bold text-indigo-900">Paso 3: Correo de la Reserva</div>
+                                <p class="text-slate-600 mt-0.5">Crear la cuenta usando <strong>la misma dirección de correo electrónico</strong> con la que reservó el vuelo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 5: Todo Incluido 4.0 (Cancelación por Cualquier Razón y 12 Reglas) -->
+                <div id="guide-tab-all40" class="hidden space-y-4">
+                    <!-- Resumen de opciones de reembolso 4.0 -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                        <div class="p-4 rounded-xl bg-amber-50/80 border border-amber-200 space-y-1.5">
+                            <div class="font-extrabold text-xs uppercase tracking-wider text-amber-800">Tarifa Todo Incluido 4.0</div>
+                            <div class="text-2xl font-black font-mono text-amber-900">20% <span class="text-xs font-sans font-semibold text-slate-600">del OAF</span></div>
+                            <p class="text-slate-700">Con un mínimo de <strong>$49.95</strong> por pasajero. Incluye todo lo del plan Premium + Voucher de $25 + Cancelación por Cualquier Razón.</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-emerald-50/80 border border-emerald-200 space-y-1.5">
+                            <div class="font-extrabold text-xs uppercase tracking-wider text-emerald-800">Opción A: 100% Crédito Aéreo</div>
+                            <div class="text-2xl font-black font-mono text-emerald-800">100% <span class="text-xs font-sans font-semibold text-slate-600">en crédito</span></div>
+                            <p class="text-slate-700">Disponible después de las primeras <strong>24 horas</strong> de la cancelación. Válido por <strong>1 año</strong> desde la emisión original para futuras compras en la misma aerolínea (no transferible ni combinable).</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-sky-50/80 border border-sky-200 space-y-1.5">
+                            <div class="font-extrabold text-xs uppercase tracking-wider text-sky-800">Opción B: 75% Reembolso en Dinero</div>
+                            <div class="text-2xl font-black font-mono text-sky-900">75% <span class="text-xs font-sans font-semibold text-slate-600">en efectivo</span></div>
+                            <p class="text-slate-700">Dinero directo a la cuenta del cliente procesado dentro de <strong>10 días</strong>. Aplica <strong>solamente para boletos que no se usaron</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Las 12 Reglas Oficiales de Cancelación por Cualquier Razón (4.0) -->
+                    <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3 text-xs">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+                            <span class="font-extrabold uppercase tracking-wider text-slate-800">Las 12 Condiciones Oficiales — Cancelación por Cualquier Razón (TCS 4.0)</span>
+                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold text-[11px]">Sin cuestionamientos ni documentación</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-slate-700">
+                            <div><strong>1. TCS no reembolsable:</strong> El valor devuelto al pasajero no incluye lo pagado por la TCS.</div>
+                            <div><strong>2. Plazo límite (24 horas):</strong> El pasajero debe cancelar <strong>no más de 24 horas antes</strong> de la hora de salida del vuelo.</div>
+                            <div><strong>3. Canal obligatorio:</strong> Las cancelaciones deben hacerse <strong>a través de ASAP</strong>, no directamente con la aerolínea.</div>
+                            <div><strong>4. Sin documentación:</strong> Ninguna documentación ni justificación se solicitará para cancelar.</div>
+                            <div><strong>5. Cero cargos de cancelación:</strong> ASAP exonerará al pasajero del <strong>100%</strong> de los costos de cancelación.</div>
+                            <div><strong>6. Exclusión de extras:</strong> No se reembolsan gastos adicionales (TCS, seguros de viaje, hoteles, protección de equipaje perdido).</div>
+                            <div><strong>7. Tiempo de reembolso en dinero:</strong> Los reembolsos en efectivo (75%) se procesan dentro de <strong>10 días</strong>.</div>
+                            <div><strong>8. Solo boletos sin usar:</strong> La opción del <strong>75% en dinero</strong> aplica únicamente para boletos que no se usaron.</div>
+                            <div><strong>9. Disponibilidad del crédito aéreo:</strong> El 100% en créditos estará disponible después de las primeras <strong>24 horas</strong> de la cancelación.</div>
+                            <div><strong>10. Vigencia del crédito (1 año):</strong> Válido por <strong>1 año</strong> desde la fecha de emisión del boleto original.</div>
+                            <div><strong>11. Uso del crédito:</strong> Podrá usarse ese valor para futuras compras dentro de la <strong>misma aerolínea</strong>.</div>
+                            <div><strong>12. Restricciones del crédito:</strong> No podrá ser combinado, transferido ni cambiado por valor en efectivo.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 6: Consejo de Ventas (Flujo de Trabajo, Puntos Clave y Señales por Nivel) -->
+                <div id="guide-tab-sales" class="hidden space-y-4 text-xs">
+                    <!-- Flujo de Trabajo en 5 pasos -->
+                    <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="font-extrabold uppercase tracking-wider text-amber-900">Flujo de Trabajo Recomendado (TCS 3.0 y 4.0)</span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-200/80 text-amber-950 font-bold text-[11px]">Si se rehúsa → Paso: Seguimiento</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+                            <div class="p-3 rounded-lg bg-white border border-amber-200/90 space-y-1">
+                                <div class="text-[11px] font-black text-amber-700">PASO 1</div>
+                                <div class="font-bold text-slate-800">Versión en OAF</div>
+                                <p class="text-slate-600 leading-snug">Entender qué versión verá el cliente en su OAF (<strong>3.0 o 4.0</strong>) según lógica GBO (entrenamiento/rol, EE.UU., USD, &lt;180 días; si no hay rol actualizado puede caer en 2.0).</p>
+                            </div>
+                            <div class="p-3 rounded-lg bg-white border border-amber-200/90 space-y-1">
+                                <div class="text-[11px] font-black text-amber-700">PASO 2</div>
+                                <div class="font-bold text-slate-800">Preguntas Abiertas</div>
+                                <p class="text-slate-600 leading-snug">Mientras buscas vuelos, haz preguntas abiertas para detectar qué beneficios le interesan.</p>
+                            </div>
+                            <div class="p-3 rounded-lg bg-white border border-amber-200/90 space-y-1">
+                                <div class="text-[11px] font-black text-amber-700">PASO 3</div>
+                                <div class="font-bold text-slate-800">Escucha Activa</div>
+                                <p class="text-slate-600 leading-snug">Escucha activamente las señales y pistas que da el cliente sobre sus factores de riesgo.</p>
+                            </div>
+                            <div class="p-3 rounded-lg bg-white border border-amber-200/90 space-y-1">
+                                <div class="text-[11px] font-black text-amber-700">PASO 4</div>
+                                <div class="font-bold text-slate-800">Momento Adecuado</div>
+                                <p class="text-slate-600 leading-snug">Presenta TCS de inmediato al surgir el contexto y al emitir el OAF al cerrar la venta.</p>
+                            </div>
+                            <div class="p-3 rounded-lg bg-white border border-amber-200/90 space-y-1">
+                                <div class="text-[11px] font-black text-amber-700">PASO 5</div>
+                                <div class="font-bold text-slate-800">Vender TCS</div>
+                                <p class="text-slate-600 leading-snug">Enfócate en cómo resuelve sus problemas. Si declina, pasa a <strong>Seguimiento</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detalle de Pasos 1 a 5 y Seguimiento -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        <!-- Paso 1 (Versión no clara) + Paso 2 (Preguntas Abiertas) -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3">
+                            <div class="font-extrabold uppercase tracking-wider text-slate-800 border-b border-slate-100 pb-1.5">
+                                Paso 1 (Si la versión en OAF aún no es clara) y Paso 2 (Preguntas Abiertas)
+                            </div>
+                            <div class="space-y-2 text-slate-700">
+                                <p><strong>Versión no clara — Subpaso 1:</strong> Promociona beneficios comunes de <strong>Básico y Premium</strong> (flexibilidad de cambio y exoneración de cargo de servicio, caída de precio 24h, vuelos irregulares y conexiones perdidas).</p>
+                                <p><strong>Versión no clara — Subpaso 2:</strong> Haz preguntas genéricas para evitar cualquier percepción de discriminación. Ej.: <em>"Queremos encontrar los mejores beneficios para usted y su vuelo. Déjeme preguntarle, ¿reside usted actualmente en los EE.UU.?"</em></p>
+                                <div class="pt-1 border-t border-slate-100">
+                                    <div class="font-bold text-slate-800 mb-1">Preguntas abiertas mientras buscas vuelos:</div>
+                                    <ul class="space-y-1">
+                                        <li>• <em>"Una de sus preferencias es un vuelo sin escalas. Aparte de dicha preferencia, ¿hay alguna otra que desee mencionar?"</em></li>
+                                        <li>• <em>"¿Qué tan a menudo viaja usted?"</em></li>
+                                        <li>• <em>"¿Alguna vez experimentó situaciones incómodas en viajes pasados? ¿Qué ocurrió en dichas oportunidades?"</em></li>
+                                        <li>• <em>"¿Alguna vez su vuelo ha sido retrasado o cancelado?"</em></li>
+                                        <li>• <em>"Usted mencionó que prefería evitar vuelos con la aerolínea 'X', ¿puedo saber la razón?"</em></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paso 3 (Escucha Activa - Ejemplos) -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3">
+                            <div class="font-extrabold uppercase tracking-wider text-slate-800 border-b border-slate-100 pb-1.5">
+                                Paso 3: Escucha Activa (Señales y Pistas del Cliente)
+                            </div>
+                            <p class="text-slate-600">El cliente suele dar una pista directa del beneficio que necesita:</p>
+                            <ul class="space-y-2 text-slate-700">
+                                <li>• <em>"¿Puedes reservar los asientos por mí? No sé si me vayan a aprobar la Visa"</em> → <strong>Cambio por cualquier razón / Exoneración de cargos de agencia</strong>.</li>
+                                <li>• <em>"¿Escala de 1 hora? Prefiero escalas más largas. Una vez perdí la conexión ya que el vuelo tuvo un retraso"</em> → <strong>Conexión perdida / Retraso o cancelación de vuelo</strong>.</li>
+                                <li>• <em>"Esta aerolínea una vez perdió mi equipaje"</em> → <strong>Retraso de equipaje</strong>.</li>
+                                <li>• <em>"Esperemos 1 día más, de repente el precio baja"</em> → <strong>Protección de caída de precio</strong>.</li>
+                                <li>• <em>"Haré un viaje a escalar unas montañas"</em> → <strong>Compensación por accidentes</strong>.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Paso 4 (Momento Ideal) + Paso 5 (Consejos de Venta) -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3">
+                            <div class="font-extrabold uppercase tracking-wider text-slate-800 border-b border-slate-100 pb-1.5">
+                                Paso 4 (Momento Ideal) y Paso 5 (Consejos para Vender)
+                            </div>
+                            <div class="space-y-2 text-slate-700">
+                                <p><strong>Momento ideal:</strong> Menciona la importancia de TCS en el instante en que surja el contexto y preséntala <strong>proactivamente durante la emisión del OAF al cerrar la venta</strong> (no esperes a que el cliente llegue a leer el OAF por su cuenta).</p>
+                                <p><strong>Enfoque al vender:</strong> Destaca cómo los beneficios ayudan a resolver sus problemas. Habla natural y genuino (no como robot), haz pausas para confirmar comprensión y apoya tu argumento con historias reales.</p>
+                                <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 space-y-1">
+                                    <div class="font-bold text-slate-800">Estadísticas reales de referencia:</div>
+                                    <p>• <strong>25 millones</strong> de maletas perdidas en 2018.</p>
+                                    <p>• Cerca del <strong>20%</strong> de los vuelos entre 2018 y 2019 tuvieron retrasos o fueron cancelados.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seguimiento de TCS -->
+                        <div class="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200 space-y-3">
+                            <div class="font-extrabold uppercase tracking-wider text-emerald-900 border-b border-emerald-200/80 pb-1.5">
+                                Seguimiento de TCS (Si el Cliente Declina)
+                            </div>
+                            <div class="space-y-2 text-slate-700">
+                                <p>Si el cliente continúa declinando TCS tras agotar recursos, <strong>no te rindas</strong>: envíale un correo con los beneficios de TCS para que los revise y haz seguimiento.</p>
+                                <p>Si decide activarla después de la venta, puedes enviar un <strong>formulario aparte de TCS a través del GBO</strong>.</p>
+                                <div class="p-2.5 rounded-lg bg-white border border-emerald-200 space-y-1">
+                                    <div class="font-bold text-emerald-900">Condiciones de activación de TCS:</div>
+                                    <p>• <strong>No más de 72 hrs.</strong> después de la venta <strong>y al menos 7 días</strong> antes de la fecha de salida del vuelo.</p>
+                                    <p>• <strong>No hay condiciones pre-existentes.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Puntos Principales para Ventas -->
+                    <div class="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200 space-y-2">
+                        <div class="font-extrabold uppercase tracking-wider text-emerald-900">Puntos Principales para Ventas (Uso de Beneficios)</div>
+                        <p class="text-slate-700 font-medium">
+                            Diferentes beneficios tienen distinto valor dependiendo de lo que cada cliente considere como un factor de riesgo en su experiencia personal de viaje.
+                        </p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-slate-700 pt-1">
+                            <li>• En los viajes cualquier cosa puede pasar; si se reserva con mucha antelación es muy probable que los planes cambien, y si es de último minuto, aún más.</li>
+                            <li>• La industria de viajes se ve afectada por circunstancias imprevistas e incluso cuando el viaje sale bien, una demora en vuelo o equipaje puede dañar la experiencia.</li>
+                            <li class="md:col-span-2 font-semibold text-emerald-900">• Comprar una TCS asegura un viaje sin preocupaciones.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Señales y Preguntas por Nivel -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Básico 3.0 y 4.0 -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-extrabold text-emerald-800 uppercase">Básico (3.0 y 4.0)</span>
+                                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Ofrece Básico</span>
+                            </div>
+                            <ul class="space-y-1.5 text-slate-700">
+                                <li>✓ ¿Esperaba que el precio del boleto bajara antes de reservar?</li>
+                                <li>✓ ¿Mencionó mala experiencia previa con servicio al cliente?</li>
+                                <li>✓ ¿Mencionó demoras o cancelaciones de vuelo anteriores?</li>
+                                <li>✓ ¿Mencionó miedo por perder la conexión con un vuelo?</li>
+                                <li>✓ ¿Subió el precio del boleto mientras trabajabas con él o antes de cerrar?</li>
+                            </ul>
+                        </div>
+
+                        <!-- Premium 3.0 y 4.0 -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-extrabold text-blue-800 uppercase">Premium (3.0 y 4.0)</span>
+                                <span class="text-[11px] font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded">Ofrece Premium</span>
+                            </div>
+                            <ul class="space-y-1.5 text-slate-700">
+                                <li>✓ ¿Mencionó que sus planes de viaje pueden cambiar?</li>
+                                <li>✓ Pregúntale qué haría si necesitara hacer un cambio.</li>
+                                <li>✓ Pregunta si ha tenido experiencias previas con cambios.</li>
+                                <li>✓ Pregunta qué pasaría si necesitara cancelar su viaje.</li>
+                                <li>✓ ¿El viaje se está reservando con bastante antelación?</li>
+                            </ul>
+                        </div>
+
+                        <!-- Todo Incluido 3.0 -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-extrabold text-amber-800 uppercase">Todo Incluido (3.0)</span>
+                                <span class="text-[11px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded">Ofrece Todo Incluido 3.0</span>
+                            </div>
+                            <ul class="space-y-1.5 text-slate-700">
+                                <li>✓ ¿Es viajero frecuente que desea un viaje sin preocupaciones?</li>
+                                <li>✓ ¿El pasajero es un adulto mayor? / ¿Ha tenido accidentes viajando?</li>
+                                <li>✓ ¿El destino es exótico o remoto? / ¿Reserva con mucha antelación?</li>
+                                <li>✓ ¿Hay predicciones de mal clima?</li>
+                                <li>✓ ¿Tiene malas experiencias con demoras o retrasos de vuelo y/o equipaje?</li>
+                            </ul>
+                        </div>
+
+                        <!-- Todo Incluido 4.0 -->
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-1.5">
+                                <span class="font-extrabold text-indigo-800 uppercase">Todo Incluido (4.0)</span>
+                                <span class="text-[11px] font-bold text-indigo-800 bg-indigo-50 px-2 py-0.5 rounded">Ofrece Todo Incluido 4.0</span>
+                            </div>
+                            <ul class="space-y-1.5 text-slate-700">
+                                <li>✓ ¿Mencionó que los planes podrían cambiar o no está seguro de las fechas?</li>
+                                <li>✓ ¿Tuvo experiencias previas con cancelaciones o reembolsos difíciles?</li>
+                                <li>✓ ¿Pregunta qué pasa si necesita cancelar el viaje?</li>
+                                <li>✓ ¿El viaje se reserva con mucha antelación?</li>
+                                <li>✓ ¿No está seguro sobre aprobación de visa o vacaciones?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- ... existing code ... -->
+                    all: {
+                        name: 'Todo Incluido',
+                        subtitle: 'Todo Premium + Voucher $25 + Cancelación Cualquier Razón',
+                        pct: 20,
+                        min: 49.95,
+                        badge: 'Máxima Flexibilidad 4.0',
+                        benefits: [
+                            'Todo lo incluido en el plan Premium',
+                            '$25 Voucher para próximo viaje (si no redime beneficios)',
+                            'Cancelación por Cualquier Razón (hasta 24h antes de la salida, vía ASAP)',
+                            'El cliente elige: 100% en crédito de la aerolínea o 75% en dinero directo (boletos sin usar)',
+                            'Exoneración del 100% de costos de cancelación sin presentar documentación'
+                        ]
+                    }
+                }
+            },
+<!-- ... existing code ... -->
+        function switchGuideTab(tabName) {
+            const tabs = ['pitch', 'objections', 'coverage', 'premium', 'all30', 'all40', 'sales'];
+            tabs.forEach(t => {
+<!-- ... existing code ... -->
